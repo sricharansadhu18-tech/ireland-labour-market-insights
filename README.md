@@ -1,5 +1,7 @@
 # ireland-labour-market-insights
 
+Repo: https://github.com/sricharansadhu18-tech/ireland-labour-market-insights
+
 Looking at Irish labour market stats from the CSO (QLF50 employment rate, QLF51 unemployment rates).
 
 I pulled the CSVs from their API, cleaned them a bit, made plots in a notebook, and put a small Streamlit app on top so I can filter by year / sex / age / education.
