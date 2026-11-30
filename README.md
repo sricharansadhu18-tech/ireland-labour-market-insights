@@ -1,5 +1,7 @@
 # Ireland Labour Market Insights
 
+[Live link](https://ireland-labour-market-insights-fupzgiwt8laua2rv6bzuyx.streamlit.app/)
+
 CSO Ireland labour market analysis using **QLF50** (employment rate) and **QLF51** (unemployment / long-term unemployment). Python cleaning + Jupyter charts + Streamlit dashboard with filters.
 
 Data source: [CSO High Value Datasets](https://www.cso.ie/en/statistics/highvaluedatasetshvd/)
