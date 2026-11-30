@@ -48,8 +48,8 @@ X axis is always quarter. Y is the rate in %.
 
 `@st.cache_data` so it doesn’t reload the csv every click.
 Sidebar has year slider + sex/age/education.
-Plotly for the line chart because hover is useful.
-There’s a csv download for whatever filter I’m looking at.
+Tabs I added: line, area, latest bars, box plot, plus heatmap / dual-axis in Extra.
+Plotly because hover is handy. CSV download for the filtered table.
 
 ## Commands I actually use
 
