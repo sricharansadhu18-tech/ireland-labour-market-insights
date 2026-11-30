@@ -1,0 +1,3 @@
+# Convenience pin file for Streamlit Community Cloud
+# (Cloud also accepts the root requirements.txt if you point it there.)
+-r ../requirements.txt

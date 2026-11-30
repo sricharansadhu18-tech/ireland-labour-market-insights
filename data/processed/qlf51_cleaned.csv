@@ -1,0 +1,1575 @@
+table,STATISTIC,statistic,quarter,year,qtr,period,sex,age_group,education,unit,rate_pct
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,15 - 24 years,All levels,%,2.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,25 - 54 years,All levels,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,25 - 54 years,Primary / lower secondary,%,4.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,25 - 54 years,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,55 - 74 years,All levels,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,All ages,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,All ages,Primary / lower secondary,%,4.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,All ages,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,All ages,Upper secondary / post-secondary,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Female,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Female,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Female,All ages,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Male,25 - 54 years,All levels,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Male,25 - 54 years,Primary / lower secondary,%,5.4
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Male,55 - 74 years,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Male,All ages,All levels,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Male,All ages,Primary / lower secondary,%,4.4
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Male,All ages,Tertiary,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2019Q1,2019,1,2019Q1,Male,All ages,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,15 - 24 years,All levels,%,2.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,25 - 54 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,25 - 54 years,Primary / lower secondary,%,4.3
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,25 - 54 years,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,55 - 74 years,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,All ages,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,All ages,Primary / lower secondary,%,4.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,All ages,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,All ages,Upper secondary / post-secondary,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Female,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Female,25 - 54 years,Upper secondary / post-secondary,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Female,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Female,All ages,Upper secondary / post-secondary,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Male,15 - 24 years,All levels,%,3.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Male,25 - 54 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Male,25 - 54 years,Primary / lower secondary,%,5.3
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Male,55 - 74 years,All levels,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Male,All ages,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Male,All ages,Primary / lower secondary,%,4.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q2,2019,2,2019Q2,Male,All ages,Upper secondary / post-secondary,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,15 - 24 years,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,25 - 54 years,Primary / lower secondary,%,4.3
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,25 - 54 years,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,55 - 74 years,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,All ages,Primary / lower secondary,%,3.1
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,All ages,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,All ages,Upper secondary / post-secondary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Female,25 - 54 years,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Female,All ages,Upper secondary / post-secondary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Male,25 - 54 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Male,All ages,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Male,All ages,Primary / lower secondary,%,3.5
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Male,All ages,Tertiary,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2019Q3,2019,3,2019Q3,Male,All ages,Upper secondary / post-secondary,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,15 - 24 years,All levels,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,25 - 54 years,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,25 - 54 years,Primary / lower secondary,%,5.4
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,25 - 54 years,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,55 - 74 years,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,All ages,All levels,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,All ages,Primary / lower secondary,%,4.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,All ages,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,All ages,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Female,25 - 54 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Female,25 - 54 years,Upper secondary / post-secondary,%,2.3
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Female,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Female,All ages,Upper secondary / post-secondary,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Male,25 - 54 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Male,25 - 54 years,Primary / lower secondary,%,6.2
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Male,All ages,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Male,All ages,Primary / lower secondary,%,4.3
+QLF51,QLF51C02,Long-term unemployment rate,2019Q4,2019,4,2019Q4,Male,All ages,Upper secondary / post-secondary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,25 - 54 years,Primary / lower secondary,%,4.2
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,25 - 54 years,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,55 - 74 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,All ages,Primary / lower secondary,%,3.1
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,All ages,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,All ages,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Female,25 - 54 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Female,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Female,All ages,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Male,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Male,55 - 74 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Male,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Male,All ages,Primary / lower secondary,%,3.4
+QLF51,QLF51C02,Long-term unemployment rate,2020Q1,2020,1,2020Q1,Male,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,55 - 74 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,All ages,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,All ages,Primary / lower secondary,%,2.6
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,All ages,Tertiary,%,0.5
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,All ages,Upper secondary / post-secondary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Female,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Female,All ages,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Male,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2020Q2,2020,2,2020Q2,Male,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,15 - 24 years,All levels,%,3.1
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,25 - 54 years,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,55 - 74 years,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,All ages,Primary / lower secondary,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,All ages,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,All ages,Upper secondary / post-secondary,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Female,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Female,All ages,All levels,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Female,All ages,Upper secondary / post-secondary,%,2.6
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Male,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Male,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2020Q3,2020,3,2020Q3,Male,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,25 - 54 years,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,2.5
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,55 - 74 years,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,All ages,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,All ages,Primary / lower secondary,%,2.9
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,All ages,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,All ages,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Female,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Female,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Female,All ages,Upper secondary / post-secondary,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Male,25 - 54 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,2.5
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Male,55 - 74 years,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Male,All ages,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Male,All ages,Primary / lower secondary,%,3.1
+QLF51,QLF51C02,Long-term unemployment rate,2020Q4,2020,4,2020Q4,Male,All ages,Upper secondary / post-secondary,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,15 - 24 years,All levels,%,3.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,25 - 54 years,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,25 - 54 years,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,2.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,55 - 74 years,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,All ages,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,All ages,Primary / lower secondary,%,3.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,All ages,Tertiary,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,All ages,Upper secondary / post-secondary,%,2.5
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Female,25 - 54 years,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Female,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Male,25 - 54 years,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Male,All ages,All levels,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Male,All ages,Tertiary,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q1,2021,1,2021Q1,Male,All ages,Upper secondary / post-secondary,%,3.1
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,15 - 24 years,All levels,%,2.5
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,25 - 54 years,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,25 - 54 years,Tertiary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,2.3
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,55 - 74 years,All levels,%,2.3
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,All ages,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,All ages,Primary / lower secondary,%,3.2
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,All ages,Tertiary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,All ages,Upper secondary / post-secondary,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Female,25 - 54 years,All levels,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Female,All ages,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Female,All ages,Tertiary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Female,All ages,Upper secondary / post-secondary,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Male,25 - 54 years,All levels,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Male,55 - 74 years,All levels,%,2.5
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Male,All ages,All levels,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Male,All ages,Tertiary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q2,2021,2,2021Q2,Male,All ages,Upper secondary / post-secondary,%,2.6
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,15 - 24 years,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,25 - 54 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,25 - 54 years,Tertiary,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,2.5
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,55 - 74 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,All ages,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,All ages,Primary / lower secondary,%,3.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,All ages,Tertiary,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,All ages,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Female,25 - 54 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Female,All ages,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Female,All ages,Tertiary,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Female,All ages,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Male,25 - 54 years,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Male,55 - 74 years,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Male,All ages,All levels,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Male,All ages,Tertiary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2021Q3,2021,3,2021Q3,Male,All ages,Upper secondary / post-secondary,%,2.3
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,15 - 24 years,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,25 - 54 years,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,25 - 54 years,Tertiary,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,55 - 74 years,All levels,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,All ages,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,All ages,Primary / lower secondary,%,2.8
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,All ages,Tertiary,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,All ages,Upper secondary / post-secondary,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Female,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Female,25 - 54 years,Tertiary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Female,55 - 74 years,All levels,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Female,All ages,All levels,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Female,All ages,Tertiary,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Female,All ages,Upper secondary / post-secondary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Male,25 - 54 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Male,55 - 74 years,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Male,All ages,All levels,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Male,All ages,Tertiary,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2021Q4,2021,4,2021Q4,Male,All ages,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,25 - 54 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,25 - 54 years,Tertiary,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,55 - 74 years,All levels,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,All ages,All levels,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,All ages,Primary / lower secondary,%,3.5
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,All ages,Tertiary,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,All ages,Upper secondary / post-secondary,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Female,25 - 54 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Female,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Female,All ages,Tertiary,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Female,All ages,Upper secondary / post-secondary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Male,25 - 54 years,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Male,All ages,All levels,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Male,All ages,Primary / lower secondary,%,3.7
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Male,All ages,Tertiary,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2022Q1,2022,1,2022Q1,Male,All ages,Upper secondary / post-secondary,%,2.3
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,25 - 54 years,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,55 - 74 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,All ages,Primary / lower secondary,%,2.6
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,All ages,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Female,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Male,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Male,55 - 74 years,All levels,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Male,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2022Q2,2022,2,2022Q2,Male,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,55 - 74 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,All ages,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,All ages,Primary / lower secondary,%,2.7
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,All ages,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,All ages,Upper secondary / post-secondary,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Female,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Female,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Male,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Male,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Male,All ages,Primary / lower secondary,%,3.4
+QLF51,QLF51C02,Long-term unemployment rate,2022Q3,2022,3,2022Q3,Male,All ages,Upper secondary / post-secondary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,25 - 54 years,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,55 - 74 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,All ages,Primary / lower secondary,%,3.4
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,All ages,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,All ages,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Female,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Female,All ages,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Female,All ages,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Male,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Male,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2022Q4,2022,4,2022Q4,Male,All ages,Upper secondary / post-secondary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,55 - 74 years,All levels,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,All ages,Primary / lower secondary,%,2.9
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,All ages,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,All ages,Upper secondary / post-secondary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Female,25 - 54 years,All levels,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Male,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Male,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2023Q1,2023,1,2023Q1,Male,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,25 - 54 years,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,55 - 74 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,All ages,Primary / lower secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,All ages,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Female,25 - 54 years,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Female,All ages,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Female,All ages,Upper secondary / post-secondary,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Male,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Male,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2023Q2,2023,2,2023Q2,Male,All ages,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,25 - 54 years,Tertiary,%,0.5
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,All ages,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,All ages,Primary / lower secondary,%,2.5
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,All ages,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Female,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Female,All ages,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Male,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Male,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2023Q3,2023,3,2023Q3,Male,All ages,Upper secondary / post-secondary,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,55 - 74 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,All ages,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,All ages,Primary / lower secondary,%,3.1
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,All ages,Tertiary,%,0.4
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,All ages,Upper secondary / post-secondary,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Female,25 - 54 years,All levels,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Female,All ages,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Female,All ages,Upper secondary / post-secondary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Male,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2023Q4,2023,4,2023Q4,Male,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,25 - 54 years,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,55 - 74 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,All ages,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Female,25 - 54 years,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Female,All ages,Upper secondary / post-secondary,%,1.7
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Male,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Male,All ages,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2024Q1,2024,1,2024Q1,Male,All ages,Upper secondary / post-secondary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,25 - 54 years,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,25 - 54 years,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,55 - 74 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,All ages,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,All ages,Primary / lower secondary,%,2.3
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,All ages,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,All ages,Upper secondary / post-secondary,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Female,25 - 54 years,All levels,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Female,All ages,All levels,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Male,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2024Q2,2024,2,2024Q2,Male,All ages,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,25 - 54 years,All levels,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,55 - 74 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,All ages,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,All ages,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,All ages,Upper secondary / post-secondary,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2024Q3,2024,3,2024Q3,Female,25 - 54 years,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2024Q3,2024,3,2024Q3,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2024Q3,2024,3,2024Q3,Female,All ages,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2024Q3,2024,3,2024Q3,Male,All ages,All levels,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,25 - 54 years,Tertiary,%,0.5
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,All ages,Tertiary,%,0.5
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,All ages,Upper secondary / post-secondary,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Female,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Male,25 - 54 years,All levels,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Male,All ages,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2024Q4,2024,4,2024Q4,Male,All ages,Upper secondary / post-secondary,%,1.5
+QLF51,QLF51C02,Long-term unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,25 - 54 years,All levels,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,55 - 74 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,All ages,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,All ages,Tertiary,%,0.5
+QLF51,QLF51C02,Long-term unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,All ages,Upper secondary / post-secondary,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2025Q1,2025,1,2025Q1,Female,25 - 54 years,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2025Q1,2025,1,2025Q1,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2025Q1,2025,1,2025Q1,Male,25 - 54 years,All levels,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2025Q1,2025,1,2025Q1,Male,All ages,All levels,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,All ages,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,All ages,Primary / lower secondary,%,2.5
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,All ages,Tertiary,%,0.5
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,All ages,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Female,25 - 54 years,All levels,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Female,All ages,All levels,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Male,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,2.3
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Male,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2025Q2,2025,2,2025Q2,Male,All ages,Upper secondary / post-secondary,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,55 - 74 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,All ages,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,All ages,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Female,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Female,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Female,All ages,Upper secondary / post-secondary,%,1.9
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Male,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Male,All ages,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2025Q3,2025,3,2025Q3,Male,All ages,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,15 - 24 years,All levels,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,25 - 54 years,Tertiary,%,0.5
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,2.3
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,All ages,Tertiary,%,0.6
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,All ages,Upper secondary / post-secondary,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Female,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Male,25 - 54 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Male,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2025Q4,2025,4,2025Q4,Male,All ages,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,25 - 54 years,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,55 - 74 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,All ages,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,All ages,Upper secondary / post-secondary,%,2.1
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Female,25 - 54 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Female,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Female,All ages,Tertiary,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Female,All ages,Upper secondary / post-secondary,%,2.3
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Male,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Male,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q1,2026,1,2026Q1,Male,All ages,Upper secondary / post-secondary,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,25 - 54 years,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,2.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,55 - 74 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,All ages,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,All ages,Upper secondary / post-secondary,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Female,25 - 54 years,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Female,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Female,All ages,Tertiary,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Female,All ages,Upper secondary / post-secondary,%,1.8
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Male,25 - 54 years,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,2.6
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Male,All ages,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2026Q2,2026,2,2026Q2,Male,All ages,Upper secondary / post-secondary,%,2.2
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,15 - 24 years,All levels,%,2.0
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,25 - 54 years,All levels,%,1.1
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,25 - 54 years,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,55 - 74 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,All ages,All levels,%,1.2
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,All ages,Primary / lower secondary,%,3.0
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,All ages,Tertiary,%,0.8
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,All ages,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Female,25 - 54 years,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Female,All ages,All levels,%,1.0
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Female,All ages,Tertiary,%,0.7
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Male,25 - 54 years,All levels,%,1.3
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Male,All ages,All levels,%,1.4
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Male,All ages,Tertiary,%,0.9
+QLF51,QLF51C02,Long-term unemployment rate,2026Q3,2026,3,2026Q3,Male,All ages,Upper secondary / post-secondary,%,1.6
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,15 - 24 years,All levels,%,11.0
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,15 - 24 years,Primary / lower secondary,%,24.7
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,15 - 24 years,Tertiary,%,6.4
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,10.6
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,25 - 54 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,25 - 54 years,Primary / lower secondary,%,8.0
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,25 - 54 years,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,55 - 74 years,Primary / lower secondary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,55 - 74 years,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,4.1
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,All ages,All levels,%,4.8
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,All ages,Primary / lower secondary,%,8.2
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,All ages,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Both sexes,All ages,Upper secondary / post-secondary,%,5.8
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,15 - 24 years,All levels,%,8.9
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,15 - 24 years,Upper secondary / post-secondary,%,8.5
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,25 - 54 years,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,25 - 54 years,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,25 - 54 years,Upper secondary / post-secondary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,55 - 74 years,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,55 - 74 years,Upper secondary / post-secondary,%,5.0
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,All ages,All levels,%,4.4
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,All ages,Primary / lower secondary,%,8.1
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,All ages,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Female,All ages,Upper secondary / post-secondary,%,5.6
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,15 - 24 years,All levels,%,12.9
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,15 - 24 years,Upper secondary / post-secondary,%,12.4
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,25 - 54 years,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,25 - 54 years,Primary / lower secondary,%,8.8
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,55 - 74 years,All levels,%,3.3
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,All ages,All levels,%,5.1
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,All ages,Primary / lower secondary,%,8.2
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,All ages,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2019Q1,2019,1,2019Q1,Male,All ages,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,15 - 24 years,All levels,%,15.6
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,15 - 24 years,Primary / lower secondary,%,34.3
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,15 - 24 years,Tertiary,%,7.6
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,14.3
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,25 - 54 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,25 - 54 years,Primary / lower secondary,%,7.8
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,25 - 54 years,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,5.3
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,55 - 74 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,55 - 74 years,Primary / lower secondary,%,4.0
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,55 - 74 years,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,4.1
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,All ages,All levels,%,5.4
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,All ages,Primary / lower secondary,%,10.2
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,All ages,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Both sexes,All ages,Upper secondary / post-secondary,%,6.9
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,15 - 24 years,All levels,%,12.9
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,15 - 24 years,Primary / lower secondary,%,25.6
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,15 - 24 years,Upper secondary / post-secondary,%,12.8
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,25 - 54 years,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,25 - 54 years,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,25 - 54 years,Upper secondary / post-secondary,%,6.2
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,55 - 74 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,All ages,All levels,%,5.2
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,All ages,Primary / lower secondary,%,9.6
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,All ages,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Female,All ages,Upper secondary / post-secondary,%,7.2
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,15 - 24 years,All levels,%,18.2
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,15 - 24 years,Primary / lower secondary,%,41.7
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,15 - 24 years,Upper secondary / post-secondary,%,15.6
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,25 - 54 years,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,25 - 54 years,Primary / lower secondary,%,8.5
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,25 - 54 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,All ages,All levels,%,5.6
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,All ages,Primary / lower secondary,%,10.4
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,All ages,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2019Q2,2019,2,2019Q2,Male,All ages,Upper secondary / post-secondary,%,6.6
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,15 - 24 years,All levels,%,13.5
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,15 - 24 years,Primary / lower secondary,%,24.8
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,15 - 24 years,Tertiary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,12.5
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,25 - 54 years,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,25 - 54 years,Primary / lower secondary,%,7.9
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,25 - 54 years,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.8
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,55 - 74 years,All levels,%,3.1
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,All ages,All levels,%,5.3
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,All ages,Primary / lower secondary,%,8.3
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,All ages,Tertiary,%,3.7
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Both sexes,All ages,Upper secondary / post-secondary,%,6.3
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,15 - 24 years,All levels,%,12.3
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,15 - 24 years,Upper secondary / post-secondary,%,11.6
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,25 - 54 years,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,25 - 54 years,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,25 - 54 years,Upper secondary / post-secondary,%,4.8
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,All ages,All levels,%,5.0
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,All ages,Primary / lower secondary,%,9.4
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,All ages,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Female,All ages,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,15 - 24 years,All levels,%,14.5
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,15 - 24 years,Primary / lower secondary,%,27.2
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,15 - 24 years,Upper secondary / post-secondary,%,13.3
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,25 - 54 years,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,25 - 54 years,Primary / lower secondary,%,7.7
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,25 - 54 years,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,4.7
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,55 - 74 years,All levels,%,3.2
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,55 - 74 years,Upper secondary / post-secondary,%,5.0
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,All ages,All levels,%,5.5
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,All ages,Primary / lower secondary,%,7.8
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,All ages,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2019Q3,2019,3,2019Q3,Male,All ages,Upper secondary / post-secondary,%,6.4
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,15 - 24 years,All levels,%,9.6
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,15 - 24 years,Primary / lower secondary,%,20.3
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,15 - 24 years,Tertiary,%,8.1
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,8.1
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,25 - 54 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,25 - 54 years,Primary / lower secondary,%,10.0
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,25 - 54 years,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,55 - 74 years,Primary / lower secondary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,All ages,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,All ages,Primary / lower secondary,%,8.7
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,All ages,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Both sexes,All ages,Upper secondary / post-secondary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,15 - 24 years,All levels,%,8.5
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,15 - 24 years,Upper secondary / post-secondary,%,6.6
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,25 - 54 years,All levels,%,3.9
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,25 - 54 years,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,25 - 54 years,Upper secondary / post-secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,All ages,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,All ages,Primary / lower secondary,%,8.9
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,All ages,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Female,All ages,Upper secondary / post-secondary,%,5.2
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,15 - 24 years,All levels,%,10.7
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,15 - 24 years,Upper secondary / post-secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,25 - 54 years,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,25 - 54 years,Primary / lower secondary,%,10.7
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,25 - 54 years,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,All ages,All levels,%,4.7
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,All ages,Primary / lower secondary,%,8.6
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,All ages,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2019Q4,2019,4,2019Q4,Male,All ages,Upper secondary / post-secondary,%,4.7
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,15 - 24 years,All levels,%,10.4
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,15 - 24 years,Primary / lower secondary,%,15.1
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,11.1
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,25 - 54 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,25 - 54 years,Primary / lower secondary,%,8.3
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,25 - 54 years,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,5.0
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,55 - 74 years,All levels,%,3.3
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,55 - 74 years,Primary / lower secondary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,55 - 74 years,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,All ages,All levels,%,4.7
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,All ages,Primary / lower secondary,%,7.2
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,All ages,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Both sexes,All ages,Upper secondary / post-secondary,%,5.9
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,15 - 24 years,All levels,%,8.7
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,15 - 24 years,Upper secondary / post-secondary,%,8.5
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,25 - 54 years,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,25 - 54 years,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,25 - 54 years,Upper secondary / post-secondary,%,5.7
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,55 - 74 years,All levels,%,2.9
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,All ages,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,All ages,Primary / lower secondary,%,6.6
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,All ages,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Female,All ages,Upper secondary / post-secondary,%,5.7
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,15 - 24 years,All levels,%,12.0
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,15 - 24 years,Upper secondary / post-secondary,%,13.3
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,25 - 54 years,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,25 - 54 years,Primary / lower secondary,%,8.7
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,4.5
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,All ages,All levels,%,4.8
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,All ages,Primary / lower secondary,%,7.5
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,All ages,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2020Q1,2020,1,2020Q1,Male,All ages,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,15 - 24 years,All levels,%,17.8
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,15 - 24 years,Primary / lower secondary,%,35.8
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,16.6
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,25 - 54 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,25 - 54 years,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,55 - 74 years,All levels,%,3.3
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,All ages,All levels,%,5.4
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,All ages,Primary / lower secondary,%,9.1
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,All ages,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Both sexes,All ages,Upper secondary / post-secondary,%,7.5
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,15 - 24 years,All levels,%,20.3
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,15 - 24 years,Upper secondary / post-secondary,%,21.4
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,25 - 54 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,25 - 54 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,25 - 54 years,Upper secondary / post-secondary,%,7.0
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,55 - 74 years,All levels,%,2.7
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,All ages,All levels,%,5.4
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,All ages,Primary / lower secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,All ages,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Female,All ages,Upper secondary / post-secondary,%,9.1
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,15 - 24 years,All levels,%,15.4
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,15 - 24 years,Primary / lower secondary,%,36.9
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,15 - 24 years,Upper secondary / post-secondary,%,12.7
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,25 - 54 years,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,25 - 54 years,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,5.5
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,55 - 74 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,All ages,All levels,%,5.4
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,All ages,Primary / lower secondary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,All ages,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2020Q2,2020,2,2020Q2,Male,All ages,Upper secondary / post-secondary,%,6.3
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,15 - 24 years,All levels,%,20.9
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,15 - 24 years,Primary / lower secondary,%,29.9
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,15 - 24 years,Tertiary,%,17.2
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,20.3
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,25 - 54 years,All levels,%,5.8
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,25 - 54 years,Primary / lower secondary,%,9.1
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,25 - 54 years,Tertiary,%,5.3
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,5.9
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,55 - 74 years,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,55 - 74 years,Primary / lower secondary,%,4.5
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,55 - 74 years,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,5.3
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,All ages,All levels,%,7.4
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,All ages,Primary / lower secondary,%,10.6
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,All ages,Tertiary,%,5.9
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Both sexes,All ages,Upper secondary / post-secondary,%,8.7
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,15 - 24 years,All levels,%,19.8
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,15 - 24 years,Tertiary,%,16.0
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,15 - 24 years,Upper secondary / post-secondary,%,20.7
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,25 - 54 years,All levels,%,6.4
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,25 - 54 years,Tertiary,%,6.2
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,25 - 54 years,Upper secondary / post-secondary,%,6.2
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,55 - 74 years,All levels,%,4.9
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,55 - 74 years,Upper secondary / post-secondary,%,5.7
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,All ages,All levels,%,7.9
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,All ages,Primary / lower secondary,%,11.7
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,All ages,Tertiary,%,6.6
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Female,All ages,Upper secondary / post-secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,15 - 24 years,All levels,%,21.9
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,15 - 24 years,Primary / lower secondary,%,34.3
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,15 - 24 years,Upper secondary / post-secondary,%,19.9
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,25 - 54 years,All levels,%,5.3
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,25 - 54 years,Primary / lower secondary,%,8.3
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,25 - 54 years,Tertiary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,5.7
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,55 - 74 years,All levels,%,4.4
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,All ages,All levels,%,7.0
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,All ages,Primary / lower secondary,%,10.1
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,All ages,Tertiary,%,5.0
+QLF51,QLF51C01,Unemployment rate,2020Q3,2020,3,2020Q3,Male,All ages,Upper secondary / post-secondary,%,8.3
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,15 - 24 years,All levels,%,14.3
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,15 - 24 years,Tertiary,%,15.2
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,12.9
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,25 - 54 years,All levels,%,5.1
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,25 - 54 years,Primary / lower secondary,%,7.4
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,25 - 54 years,Tertiary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,6.4
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,55 - 74 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,55 - 74 years,Primary / lower secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,55 - 74 years,Tertiary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,All ages,All levels,%,5.9
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,All ages,Not stated,%,9.7
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,All ages,Primary / lower secondary,%,7.3
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,All ages,Tertiary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Both sexes,All ages,Upper secondary / post-secondary,%,7.0
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,15 - 24 years,All levels,%,15.1
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,15 - 24 years,Upper secondary / post-secondary,%,12.7
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,25 - 54 years,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,25 - 54 years,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,25 - 54 years,Upper secondary / post-secondary,%,7.0
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,55 - 74 years,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,All ages,All levels,%,5.7
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,All ages,Primary / lower secondary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,All ages,Tertiary,%,4.3
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Female,All ages,Upper secondary / post-secondary,%,7.2
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,15 - 24 years,All levels,%,13.5
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,15 - 24 years,Upper secondary / post-secondary,%,13.1
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,25 - 54 years,All levels,%,5.5
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,25 - 54 years,Primary / lower secondary,%,8.0
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,25 - 54 years,Tertiary,%,4.3
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,55 - 74 years,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,All ages,All levels,%,6.1
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,All ages,Primary / lower secondary,%,6.7
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,All ages,Tertiary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2020Q4,2020,4,2020Q4,Male,All ages,Upper secondary / post-secondary,%,6.8
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,15 - 24 years,All levels,%,15.7
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,15 - 24 years,Primary / lower secondary,%,23.6
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,15 - 24 years,Tertiary,%,11.1
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,15.7
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,25 - 54 years,All levels,%,6.3
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,25 - 54 years,Primary / lower secondary,%,12.5
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,25 - 54 years,Tertiary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,9.2
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,55 - 74 years,All levels,%,5.6
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,55 - 74 years,Primary / lower secondary,%,6.2
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,55 - 74 years,Tertiary,%,4.8
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,All ages,All levels,%,7.1
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,All ages,Not stated,%,8.6
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,All ages,Primary / lower secondary,%,11.6
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,All ages,Tertiary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Both sexes,All ages,Upper secondary / post-secondary,%,9.8
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,15 - 24 years,All levels,%,17.4
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,15 - 24 years,Upper secondary / post-secondary,%,18.6
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,25 - 54 years,All levels,%,5.6
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,25 - 54 years,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,25 - 54 years,Upper secondary / post-secondary,%,9.5
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,55 - 74 years,All levels,%,5.9
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,All ages,All levels,%,7.0
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,All ages,Primary / lower secondary,%,15.4
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,All ages,Tertiary,%,4.0
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Female,All ages,Upper secondary / post-secondary,%,10.4
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,15 - 24 years,All levels,%,14.1
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,15 - 24 years,Upper secondary / post-secondary,%,13.6
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,25 - 54 years,All levels,%,6.8
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,25 - 54 years,Primary / lower secondary,%,11.6
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,25 - 54 years,Tertiary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,55 - 74 years,All levels,%,5.4
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,55 - 74 years,Upper secondary / post-secondary,%,6.2
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,All ages,All levels,%,7.3
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,All ages,Primary / lower secondary,%,10.1
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,All ages,Tertiary,%,4.8
+QLF51,QLF51C01,Unemployment rate,2021Q1,2021,1,2021Q1,Male,All ages,Upper secondary / post-secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,15 - 24 years,All levels,%,21.1
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,15 - 24 years,Primary / lower secondary,%,38.5
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,15 - 24 years,Tertiary,%,12.3
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,20.6
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,25 - 54 years,All levels,%,5.2
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,25 - 54 years,Primary / lower secondary,%,10.2
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,25 - 54 years,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,6.8
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,55 - 74 years,All levels,%,5.9
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,55 - 74 years,Primary / lower secondary,%,6.6
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,55 - 74 years,Tertiary,%,5.5
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,5.9
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,All ages,All levels,%,7.3
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,All ages,Primary / lower secondary,%,14.0
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,All ages,Tertiary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Both sexes,All ages,Upper secondary / post-secondary,%,9.5
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,15 - 24 years,All levels,%,21.0
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,15 - 24 years,Primary / lower secondary,%,42.6
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,15 - 24 years,Upper secondary / post-secondary,%,22.1
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,25 - 54 years,All levels,%,5.1
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,25 - 54 years,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,25 - 54 years,Upper secondary / post-secondary,%,7.2
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,55 - 74 years,All levels,%,5.5
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,55 - 74 years,Tertiary,%,5.6
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,All ages,All levels,%,7.2
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,All ages,Primary / lower secondary,%,18.4
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,All ages,Tertiary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Female,All ages,Upper secondary / post-secondary,%,10.0
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,15 - 24 years,All levels,%,21.3
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,15 - 24 years,Primary / lower secondary,%,35.4
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,15 - 24 years,Upper secondary / post-secondary,%,19.3
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,25 - 54 years,All levels,%,5.3
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,25 - 54 years,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,6.5
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,55 - 74 years,All levels,%,6.1
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,55 - 74 years,Tertiary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,55 - 74 years,Upper secondary / post-secondary,%,6.8
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,All ages,All levels,%,7.4
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,All ages,Primary / lower secondary,%,12.1
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,All ages,Tertiary,%,4.7
+QLF51,QLF51C01,Unemployment rate,2021Q2,2021,2,2021Q2,Male,All ages,Upper secondary / post-secondary,%,9.1
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,15 - 24 years,All levels,%,12.1
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,15 - 24 years,Primary / lower secondary,%,14.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,15 - 24 years,Tertiary,%,14.6
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,10.4
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,25 - 54 years,All levels,%,4.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,25 - 54 years,Primary / lower secondary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,25 - 54 years,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,6.1
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,55 - 74 years,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,55 - 74 years,Primary / lower secondary,%,4.8
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,55 - 74 years,Tertiary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,All ages,All levels,%,5.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,All ages,Primary / lower secondary,%,8.6
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,All ages,Tertiary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Both sexes,All ages,Upper secondary / post-secondary,%,6.8
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,15 - 24 years,All levels,%,11.9
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,15 - 24 years,Tertiary,%,12.1
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,15 - 24 years,Upper secondary / post-secondary,%,11.6
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,25 - 54 years,All levels,%,4.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,25 - 54 years,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,25 - 54 years,Upper secondary / post-secondary,%,7.1
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,55 - 74 years,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,55 - 74 years,Tertiary,%,4.3
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,All ages,All levels,%,5.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,All ages,Primary / lower secondary,%,9.9
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,All ages,Tertiary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Female,All ages,Upper secondary / post-secondary,%,7.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,15 - 24 years,All levels,%,12.3
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,15 - 24 years,Tertiary,%,17.8
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,15 - 24 years,Upper secondary / post-secondary,%,9.4
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,25 - 54 years,All levels,%,4.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,25 - 54 years,Primary / lower secondary,%,8.4
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,25 - 54 years,Tertiary,%,3.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,5.3
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,55 - 74 years,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,55 - 74 years,Tertiary,%,4.5
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,All ages,All levels,%,5.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,All ages,Primary / lower secondary,%,8.0
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,All ages,Tertiary,%,4.7
+QLF51,QLF51C01,Unemployment rate,2021Q3,2021,3,2021Q3,Male,All ages,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,15 - 24 years,All levels,%,10.2
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,15 - 24 years,Primary / lower secondary,%,17.0
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,15 - 24 years,Tertiary,%,8.1
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,9.4
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,25 - 54 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,25 - 54 years,Primary / lower secondary,%,7.6
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,25 - 54 years,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,5.0
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,55 - 74 years,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,55 - 74 years,Tertiary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,4.0
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,All ages,All levels,%,4.9
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,All ages,Primary / lower secondary,%,7.9
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,All ages,Tertiary,%,3.7
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Both sexes,All ages,Upper secondary / post-secondary,%,5.7
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,15 - 24 years,All levels,%,9.7
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,15 - 24 years,Upper secondary / post-secondary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,25 - 54 years,All levels,%,3.9
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,25 - 54 years,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,25 - 54 years,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,55 - 74 years,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,All ages,All levels,%,4.8
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,All ages,Primary / lower secondary,%,10.8
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,All ages,Tertiary,%,4.0
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Female,All ages,Upper secondary / post-secondary,%,5.3
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,15 - 24 years,All levels,%,10.8
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,15 - 24 years,Upper secondary / post-secondary,%,9.8
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,25 - 54 years,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,25 - 54 years,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,5.5
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,55 - 74 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,All ages,All levels,%,4.9
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,All ages,Primary / lower secondary,%,6.7
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,All ages,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2021Q4,2021,4,2021Q4,Male,All ages,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,15 - 24 years,All levels,%,7.4
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,15 - 24 years,Primary / lower secondary,%,13.6
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,6.7
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,25 - 54 years,All levels,%,4.7
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,25 - 54 years,Primary / lower secondary,%,11.9
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,25 - 54 years,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,5.8
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,55 - 74 years,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,4.1
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,All ages,All levels,%,4.8
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,All ages,Primary / lower secondary,%,8.8
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,All ages,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Both sexes,All ages,Upper secondary / post-secondary,%,5.7
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,15 - 24 years,All levels,%,7.6
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,15 - 24 years,Upper secondary / post-secondary,%,6.8
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,25 - 54 years,All levels,%,4.4
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,25 - 54 years,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,25 - 54 years,Upper secondary / post-secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,All ages,All levels,%,4.7
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,All ages,Primary / lower secondary,%,10.5
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,All ages,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Female,All ages,Upper secondary / post-secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,15 - 24 years,All levels,%,7.2
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,15 - 24 years,Upper secondary / post-secondary,%,6.5
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,25 - 54 years,All levels,%,4.9
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,25 - 54 years,Primary / lower secondary,%,11.3
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,25 - 54 years,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,6.1
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,All ages,All levels,%,4.9
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,All ages,Primary / lower secondary,%,8.0
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,All ages,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2022Q1,2022,1,2022Q1,Male,All ages,Upper secondary / post-secondary,%,5.9
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,15 - 24 years,All levels,%,11.6
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,15 - 24 years,Primary / lower secondary,%,21.3
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,15 - 24 years,Tertiary,%,8.7
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,25 - 54 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,25 - 54 years,Primary / lower secondary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,25 - 54 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,All ages,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,All ages,Primary / lower secondary,%,9.9
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,All ages,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Both sexes,All ages,Upper secondary / post-secondary,%,5.2
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,15 - 24 years,All levels,%,10.5
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,15 - 24 years,Primary / lower secondary,%,18.4
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,15 - 24 years,Upper secondary / post-secondary,%,8.8
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,25 - 54 years,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,25 - 54 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,25 - 54 years,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,All ages,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,All ages,Primary / lower secondary,%,11.7
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,All ages,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Female,All ages,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,15 - 24 years,All levels,%,12.6
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,15 - 24 years,Primary / lower secondary,%,23.8
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,15 - 24 years,Upper secondary / post-secondary,%,9.1
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,25 - 54 years,All levels,%,3.4
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,55 - 74 years,All levels,%,2.9
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,All ages,All levels,%,4.4
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,All ages,Primary / lower secondary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,All ages,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2022Q2,2022,2,2022Q2,Male,All ages,Upper secondary / post-secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,15 - 24 years,All levels,%,12.0
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,15 - 24 years,Primary / lower secondary,%,16.4
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,15 - 24 years,Tertiary,%,12.3
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,10.7
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,25 - 54 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,25 - 54 years,Primary / lower secondary,%,8.9
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,25 - 54 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,55 - 74 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,All ages,All levels,%,4.4
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,All ages,Primary / lower secondary,%,8.9
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,All ages,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Both sexes,All ages,Upper secondary / post-secondary,%,5.2
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,15 - 24 years,All levels,%,12.9
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,15 - 24 years,Upper secondary / post-secondary,%,10.3
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,25 - 54 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,25 - 54 years,Upper secondary / post-secondary,%,5.8
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,55 - 74 years,All levels,%,2.9
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,All ages,All levels,%,4.8
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,All ages,Primary / lower secondary,%,10.9
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,All ages,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Female,All ages,Upper secondary / post-secondary,%,6.1
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,15 - 24 years,All levels,%,11.3
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,15 - 24 years,Upper secondary / post-secondary,%,11.0
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,25 - 54 years,All levels,%,3.2
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,25 - 54 years,Primary / lower secondary,%,9.1
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,25 - 54 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,All ages,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,All ages,Primary / lower secondary,%,7.9
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,All ages,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2022Q3,2022,3,2022Q3,Male,All ages,Upper secondary / post-secondary,%,4.5
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,15 - 24 years,All levels,%,9.1
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,15 - 24 years,Primary / lower secondary,%,16.7
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,7.4
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,25 - 54 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,25 - 54 years,Primary / lower secondary,%,7.6
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,25 - 54 years,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,55 - 74 years,All levels,%,3.0
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,All ages,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,All ages,Primary / lower secondary,%,7.9
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,All ages,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Both sexes,All ages,Upper secondary / post-secondary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,15 - 24 years,All levels,%,8.7
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,15 - 24 years,Upper secondary / post-secondary,%,7.2
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,25 - 54 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,25 - 54 years,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,25 - 54 years,Upper secondary / post-secondary,%,5.3
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,All ages,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,All ages,Primary / lower secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,All ages,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Female,All ages,Upper secondary / post-secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,15 - 24 years,All levels,%,9.5
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,15 - 24 years,Upper secondary / post-secondary,%,7.5
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,25 - 54 years,All levels,%,3.4
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,4.1
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,55 - 74 years,All levels,%,2.7
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,All ages,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,All ages,Primary / lower secondary,%,7.2
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,All ages,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2022Q4,2022,4,2022Q4,Male,All ages,Upper secondary / post-secondary,%,4.5
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,15 - 24 years,All levels,%,8.6
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,15 - 24 years,Primary / lower secondary,%,14.7
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,7.3
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,25 - 54 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,25 - 54 years,Primary / lower secondary,%,8.6
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.1
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,55 - 74 years,All levels,%,3.0
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,55 - 74 years,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,All ages,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,All ages,Primary / lower secondary,%,7.8
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,All ages,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Both sexes,All ages,Upper secondary / post-secondary,%,4.5
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,15 - 24 years,All levels,%,8.1
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,15 - 24 years,Upper secondary / post-secondary,%,7.1
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,25 - 54 years,All levels,%,3.1
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,25 - 54 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,25 - 54 years,Upper secondary / post-secondary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,55 - 74 years,All levels,%,3.2
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,All ages,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,All ages,Primary / lower secondary,%,8.9
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,All ages,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Female,All ages,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,15 - 24 years,All levels,%,9.0
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,15 - 24 years,Upper secondary / post-secondary,%,7.5
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,25 - 54 years,All levels,%,3.9
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,25 - 54 years,Primary / lower secondary,%,7.7
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,25 - 54 years,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,All ages,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,All ages,Primary / lower secondary,%,7.3
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,All ages,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2023Q1,2023,1,2023Q1,Male,All ages,Upper secondary / post-secondary,%,4.7
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,15 - 24 years,All levels,%,12.2
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,15 - 24 years,Primary / lower secondary,%,18.7
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,15 - 24 years,Tertiary,%,10.6
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,10.0
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,25 - 54 years,All levels,%,3.3
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,25 - 54 years,Primary / lower secondary,%,5.6
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,25 - 54 years,Tertiary,%,2.4
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.3
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,55 - 74 years,All levels,%,3.0
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,All ages,All levels,%,4.4
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,All ages,Primary / lower secondary,%,8.1
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,All ages,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Both sexes,All ages,Upper secondary / post-secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,15 - 24 years,All levels,%,11.6
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,15 - 24 years,Primary / lower secondary,%,20.3
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,15 - 24 years,Upper secondary / post-secondary,%,7.4
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,25 - 54 years,All levels,%,3.1
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,25 - 54 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,25 - 54 years,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,55 - 74 years,All levels,%,2.6
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,All ages,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,All ages,Primary / lower secondary,%,9.7
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,All ages,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Female,All ages,Upper secondary / post-secondary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,15 - 24 years,All levels,%,12.8
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,15 - 24 years,Primary / lower secondary,%,17.2
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,15 - 24 years,Upper secondary / post-secondary,%,12.1
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,25 - 54 years,All levels,%,3.4
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,25 - 54 years,Tertiary,%,2.3
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,55 - 74 years,All levels,%,3.3
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,All ages,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,All ages,Primary / lower secondary,%,7.3
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,All ages,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2023Q2,2023,2,2023Q2,Male,All ages,Upper secondary / post-secondary,%,5.7
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,15 - 24 years,All levels,%,12.3
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,15 - 24 years,Primary / lower secondary,%,21.0
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,15 - 24 years,Tertiary,%,11.8
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,9.6
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,25 - 54 years,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,25 - 54 years,Primary / lower secondary,%,9.2
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,25 - 54 years,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.3
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,55 - 74 years,All levels,%,2.2
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,All ages,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,All ages,Primary / lower secondary,%,9.5
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,All ages,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Both sexes,All ages,Upper secondary / post-secondary,%,5.1
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,15 - 24 years,All levels,%,12.7
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,15 - 24 years,Primary / lower secondary,%,23.1
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,15 - 24 years,Upper secondary / post-secondary,%,9.9
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,25 - 54 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,25 - 54 years,Upper secondary / post-secondary,%,4.0
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,55 - 74 years,All levels,%,2.5
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,All ages,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,All ages,Primary / lower secondary,%,12.0
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,All ages,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Female,All ages,Upper secondary / post-secondary,%,5.2
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,15 - 24 years,All levels,%,11.8
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,15 - 24 years,Primary / lower secondary,%,19.2
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,15 - 24 years,Upper secondary / post-secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,25 - 54 years,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,25 - 54 years,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,55 - 74 years,All levels,%,2.1
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,All ages,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,All ages,Primary / lower secondary,%,8.3
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,All ages,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2023Q3,2023,3,2023Q3,Male,All ages,Upper secondary / post-secondary,%,5.0
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,15 - 24 years,All levels,%,9.4
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,15 - 24 years,Primary / lower secondary,%,15.4
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,8.8
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,25 - 54 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,25 - 54 years,Primary / lower secondary,%,9.5
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,55 - 74 years,All levels,%,3.2
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,55 - 74 years,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,All ages,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,All ages,Primary / lower secondary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,All ages,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Both sexes,All ages,Upper secondary / post-secondary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,15 - 24 years,All levels,%,9.7
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,15 - 24 years,Upper secondary / post-secondary,%,9.8
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,25 - 54 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,25 - 54 years,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,25 - 54 years,Upper secondary / post-secondary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,55 - 74 years,All levels,%,3.3
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,All ages,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,All ages,Primary / lower secondary,%,10.5
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,All ages,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Female,All ages,Upper secondary / post-secondary,%,5.2
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,15 - 24 years,All levels,%,9.0
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,15 - 24 years,Upper secondary / post-secondary,%,7.8
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,25 - 54 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,25 - 54 years,Tertiary,%,2.0
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,4.5
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,55 - 74 years,All levels,%,3.0
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,All ages,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,All ages,Primary / lower secondary,%,8.2
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,All ages,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2023Q4,2023,4,2023Q4,Male,All ages,Upper secondary / post-secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,15 - 24 years,All levels,%,8.8
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,15 - 24 years,Primary / lower secondary,%,13.5
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,8.7
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,25 - 54 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,25 - 54 years,Primary / lower secondary,%,7.6
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,25 - 54 years,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.6
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,55 - 74 years,All levels,%,2.7
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,55 - 74 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,All ages,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,All ages,Primary / lower secondary,%,6.7
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,All ages,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Both sexes,All ages,Upper secondary / post-secondary,%,5.1
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,15 - 24 years,All levels,%,8.8
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,15 - 24 years,Upper secondary / post-secondary,%,8.2
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,25 - 54 years,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,25 - 54 years,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,25 - 54 years,Upper secondary / post-secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,55 - 74 years,All levels,%,2.7
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,All ages,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,All ages,Primary / lower secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,All ages,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Female,All ages,Upper secondary / post-secondary,%,5.5
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,15 - 24 years,All levels,%,8.7
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,15 - 24 years,Upper secondary / post-secondary,%,9.2
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,25 - 54 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,25 - 54 years,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,4.0
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,55 - 74 years,All levels,%,2.6
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,All ages,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,All ages,Primary / lower secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,All ages,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2024Q1,2024,1,2024Q1,Male,All ages,Upper secondary / post-secondary,%,4.8
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,15 - 24 years,All levels,%,12.0
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,15 - 24 years,Primary / lower secondary,%,20.7
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,15 - 24 years,Tertiary,%,9.7
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,10.2
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,25 - 54 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,25 - 54 years,Primary / lower secondary,%,8.5
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,25 - 54 years,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,55 - 74 years,All levels,%,2.5
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,55 - 74 years,Tertiary,%,2.4
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,All ages,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,All ages,Primary / lower secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,All ages,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Both sexes,All ages,Upper secondary / post-secondary,%,4.8
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,15 - 24 years,All levels,%,11.0
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,15 - 24 years,Primary / lower secondary,%,19.7
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,15 - 24 years,Upper secondary / post-secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,25 - 54 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,25 - 54 years,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,25 - 54 years,Upper secondary / post-secondary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,All ages,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,All ages,Primary / lower secondary,%,11.4
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,All ages,Tertiary,%,3.7
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Female,All ages,Upper secondary / post-secondary,%,4.7
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,15 - 24 years,All levels,%,13.0
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,15 - 24 years,Primary / lower secondary,%,21.5
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,15 - 24 years,Upper secondary / post-secondary,%,10.9
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,25 - 54 years,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,25 - 54 years,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,55 - 74 years,All levels,%,2.3
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,All ages,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,All ages,Primary / lower secondary,%,8.2
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,All ages,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2024Q2,2024,2,2024Q2,Male,All ages,Upper secondary / post-secondary,%,4.8
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,15 - 24 years,All levels,%,11.5
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,15 - 24 years,Primary / lower secondary,%,15.4
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,15 - 24 years,Tertiary,%,11.2
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,10.7
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,25 - 54 years,All levels,%,3.4
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,25 - 54 years,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,55 - 74 years,All levels,%,3.3
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,55 - 74 years,Tertiary,%,4.1
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,All ages,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,All ages,Primary / lower secondary,%,7.2
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,All ages,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Both sexes,All ages,Upper secondary / post-secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,15 - 24 years,All levels,%,11.8
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,15 - 24 years,Primary / lower secondary,%,17.3
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,15 - 24 years,Upper secondary / post-secondary,%,10.6
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,25 - 54 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,25 - 54 years,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,25 - 54 years,Upper secondary / post-secondary,%,4.7
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,55 - 74 years,All levels,%,3.9
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,All ages,All levels,%,4.7
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,All ages,Primary / lower secondary,%,10.9
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,All ages,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Female,All ages,Upper secondary / post-secondary,%,5.9
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,15 - 24 years,All levels,%,11.2
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,15 - 24 years,Upper secondary / post-secondary,%,10.8
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,25 - 54 years,All levels,%,3.3
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,25 - 54 years,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,55 - 74 years,Tertiary,%,4.3
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,All ages,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,All ages,Primary / lower secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,All ages,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2024Q3,2024,3,2024Q3,Male,All ages,Upper secondary / post-secondary,%,5.0
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,15 - 24 years,All levels,%,9.9
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,15 - 24 years,Primary / lower secondary,%,15.9
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,15 - 24 years,Tertiary,%,9.0
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,8.6
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,25 - 54 years,All levels,%,3.4
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,25 - 54 years,Primary / lower secondary,%,8.2
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,25 - 54 years,Tertiary,%,2.4
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,55 - 74 years,All levels,%,2.6
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,55 - 74 years,Tertiary,%,2.5
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,All ages,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,All ages,Primary / lower secondary,%,7.7
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,All ages,Tertiary,%,2.8
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Both sexes,All ages,Upper secondary / post-secondary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Female,15 - 24 years,All levels,%,9.4
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Female,25 - 54 years,All levels,%,3.2
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Female,25 - 54 years,Tertiary,%,2.2
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Female,25 - 54 years,Upper secondary / post-secondary,%,4.5
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Female,55 - 74 years,All levels,%,2.2
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Female,All ages,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Female,All ages,Primary / lower secondary,%,9.1
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Female,All ages,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Female,All ages,Upper secondary / post-secondary,%,4.7
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,15 - 24 years,All levels,%,10.4
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,15 - 24 years,Upper secondary / post-secondary,%,8.9
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,25 - 54 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,4.3
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,55 - 74 years,All levels,%,2.9
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,All ages,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,All ages,Primary / lower secondary,%,7.0
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,All ages,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2024Q4,2024,4,2024Q4,Male,All ages,Upper secondary / post-secondary,%,5.1
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,15 - 24 years,All levels,%,9.5
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,15 - 24 years,Primary / lower secondary,%,20.4
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,6.6
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,25 - 54 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,25 - 54 years,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.0
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,55 - 74 years,All levels,%,3.2
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,55 - 74 years,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,All ages,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,All ages,Primary / lower secondary,%,9.1
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,All ages,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Both sexes,All ages,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,15 - 24 years,All levels,%,10.6
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,15 - 24 years,Primary / lower secondary,%,22.9
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,25 - 54 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,25 - 54 years,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,25 - 54 years,Upper secondary / post-secondary,%,4.1
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,55 - 74 years,All levels,%,2.9
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,All ages,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,All ages,Primary / lower secondary,%,11.7
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,All ages,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Female,All ages,Upper secondary / post-secondary,%,4.3
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,15 - 24 years,All levels,%,8.6
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,15 - 24 years,Upper secondary / post-secondary,%,6.5
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,25 - 54 years,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,25 - 54 years,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,All ages,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,All ages,Primary / lower secondary,%,7.8
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,All ages,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2025Q1,2025,1,2025Q1,Male,All ages,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,15 - 24 years,All levels,%,13.2
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,15 - 24 years,Primary / lower secondary,%,25.3
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,11.4
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,25 - 54 years,All levels,%,3.9
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,25 - 54 years,Primary / lower secondary,%,8.9
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,25 - 54 years,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.9
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,55 - 74 years,All levels,%,2.4
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,55 - 74 years,Tertiary,%,2.3
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,All ages,All levels,%,4.8
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,All ages,Primary / lower secondary,%,11.1
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,All ages,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Both sexes,All ages,Upper secondary / post-secondary,%,5.7
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,15 - 24 years,All levels,%,12.6
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,15 - 24 years,Primary / lower secondary,%,23.0
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,15 - 24 years,Upper secondary / post-secondary,%,11.2
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,25 - 54 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,25 - 54 years,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,25 - 54 years,Upper secondary / post-secondary,%,4.2
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,55 - 74 years,All levels,%,2.4
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,All ages,All levels,%,4.5
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,All ages,Primary / lower secondary,%,13.2
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,All ages,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Female,All ages,Upper secondary / post-secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,15 - 24 years,All levels,%,13.8
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,15 - 24 years,Primary / lower secondary,%,27.2
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,15 - 24 years,Upper secondary / post-secondary,%,11.5
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,25 - 54 years,All levels,%,4.2
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,25 - 54 years,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,5.4
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,55 - 74 years,All levels,%,2.4
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,All ages,All levels,%,5.0
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,All ages,Primary / lower secondary,%,10.1
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,All ages,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2025Q2,2025,2,2025Q2,Male,All ages,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,15 - 24 years,All levels,%,14.1
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,15 - 24 years,Primary / lower secondary,%,19.9
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,15 - 24 years,Tertiary,%,11.1
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,13.2
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,25 - 54 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,25 - 54 years,Primary / lower secondary,%,10.9
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,25 - 54 years,Tertiary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,5.8
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,55 - 74 years,All levels,%,3.3
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,55 - 74 years,Tertiary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,All ages,All levels,%,5.3
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,All ages,Primary / lower secondary,%,10.0
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,All ages,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Both sexes,All ages,Upper secondary / post-secondary,%,6.9
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,15 - 24 years,All levels,%,14.0
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,15 - 24 years,Primary / lower secondary,%,21.1
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,15 - 24 years,Upper secondary / post-secondary,%,13.7
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,25 - 54 years,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,25 - 54 years,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,25 - 54 years,Upper secondary / post-secondary,%,5.6
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,55 - 74 years,All levels,%,3.9
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,55 - 74 years,Tertiary,%,4.5
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,All ages,All levels,%,5.3
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,All ages,Primary / lower secondary,%,13.3
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,All ages,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Female,All ages,Upper secondary / post-secondary,%,7.0
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,15 - 24 years,All levels,%,14.2
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,15 - 24 years,Primary / lower secondary,%,18.8
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,15 - 24 years,Upper secondary / post-secondary,%,12.8
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,25 - 54 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,25 - 54 years,Tertiary,%,2.6
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,All ages,All levels,%,5.2
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,All ages,Primary / lower secondary,%,8.3
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,All ages,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2025Q3,2025,3,2025Q3,Male,All ages,Upper secondary / post-secondary,%,6.8
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,15 - 24 years,All levels,%,9.8
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,15 - 24 years,Primary / lower secondary,%,18.3
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,8.6
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,25 - 54 years,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,25 - 54 years,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,5.0
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,55 - 74 years,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,All ages,All levels,%,4.4
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,All ages,Primary / lower secondary,%,8.5
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,All ages,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Both sexes,All ages,Upper secondary / post-secondary,%,5.2
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,15 - 24 years,All levels,%,9.4
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,15 - 24 years,Upper secondary / post-secondary,%,7.9
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,25 - 54 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,25 - 54 years,Tertiary,%,3.1
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,25 - 54 years,Upper secondary / post-secondary,%,5.1
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,All ages,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,All ages,Primary / lower secondary,%,9.6
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,All ages,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Female,All ages,Upper secondary / post-secondary,%,5.3
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,15 - 24 years,All levels,%,10.1
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,15 - 24 years,Upper secondary / post-secondary,%,9.1
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,25 - 54 years,All levels,%,3.9
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,25 - 54 years,Tertiary,%,3.0
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,25 - 54 years,Upper secondary / post-secondary,%,5.0
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,55 - 74 years,All levels,%,2.8
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,All ages,All levels,%,4.4
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,All ages,Primary / lower secondary,%,7.9
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,All ages,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2025Q4,2025,4,2025Q4,Male,All ages,Upper secondary / post-secondary,%,5.2
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,15 - 24 years,All levels,%,10.2
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,15 - 24 years,Primary / lower secondary,%,17.8
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,9.3
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,25 - 54 years,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,25 - 54 years,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,5.9
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,55 - 74 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,55 - 74 years,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,All ages,All levels,%,4.9
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,All ages,Primary / lower secondary,%,8.6
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,All ages,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Both sexes,All ages,Upper secondary / post-secondary,%,6.2
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,15 - 24 years,All levels,%,9.9
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,15 - 24 years,Upper secondary / post-secondary,%,10.1
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,25 - 54 years,All levels,%,4.8
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,25 - 54 years,Tertiary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,25 - 54 years,Upper secondary / post-secondary,%,6.8
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,55 - 74 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,All ages,All levels,%,5.1
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,All ages,Primary / lower secondary,%,10.5
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,All ages,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Female,All ages,Upper secondary / post-secondary,%,6.9
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,15 - 24 years,All levels,%,10.5
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,15 - 24 years,Upper secondary / post-secondary,%,8.8
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,25 - 54 years,All levels,%,3.9
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,25 - 54 years,Tertiary,%,2.7
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,25 - 54 years,Upper secondary / post-secondary,%,5.3
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,55 - 74 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,All ages,All levels,%,4.6
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,All ages,Primary / lower secondary,%,7.7
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,All ages,Tertiary,%,3.2
+QLF51,QLF51C01,Unemployment rate,2026Q1,2026,1,2026Q1,Male,All ages,Upper secondary / post-secondary,%,5.6
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,15 - 24 years,All levels,%,13.2
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,15 - 24 years,Primary / lower secondary,%,25.9
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,10.3
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,25 - 54 years,All levels,%,4.0
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,25 - 54 years,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.8
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,55 - 74 years,All levels,%,3.6
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,55 - 74 years,Tertiary,%,3.6
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,4.0
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,All ages,All levels,%,5.1
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,All ages,Primary / lower secondary,%,11.2
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,All ages,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Both sexes,All ages,Upper secondary / post-secondary,%,5.9
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,15 - 24 years,All levels,%,11.8
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,15 - 24 years,Primary / lower secondary,%,21.2
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,15 - 24 years,Upper secondary / post-secondary,%,10.8
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,25 - 54 years,All levels,%,4.4
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,25 - 54 years,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,25 - 54 years,Upper secondary / post-secondary,%,5.5
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,55 - 74 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,All ages,All levels,%,5.2
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,All ages,Primary / lower secondary,%,13.8
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,All ages,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Female,All ages,Upper secondary / post-secondary,%,6.4
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,15 - 24 years,All levels,%,14.5
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,15 - 24 years,Primary / lower secondary,%,29.8
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,15 - 24 years,Upper secondary / post-secondary,%,9.9
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,25 - 54 years,All levels,%,3.7
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,25 - 54 years,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,25 - 54 years,Upper secondary / post-secondary,%,4.4
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,55 - 74 years,Tertiary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,All ages,All levels,%,5.0
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,All ages,Primary / lower secondary,%,10.0
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,All ages,Tertiary,%,3.7
+QLF51,QLF51C01,Unemployment rate,2026Q2,2026,2,2026Q2,Male,All ages,Upper secondary / post-secondary,%,5.5
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,15 - 24 years,All levels,%,12.6
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,15 - 24 years,Primary / lower secondary,%,19.9
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,15 - 24 years,Tertiary,%,12.0
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,15 - 24 years,Upper secondary / post-secondary,%,10.4
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,25 - 54 years,All levels,%,4.1
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,25 - 54 years,Primary / lower secondary,%,9.2
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,25 - 54 years,Tertiary,%,3.5
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,25 - 54 years,Upper secondary / post-secondary,%,4.7
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,55 - 74 years,All levels,%,3.2
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,55 - 74 years,Tertiary,%,3.4
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,55 - 74 years,Upper secondary / post-secondary,%,2.9
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,All ages,All levels,%,5.0
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,All ages,Primary / lower secondary,%,9.9
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,All ages,Tertiary,%,3.9
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Both sexes,All ages,Upper secondary / post-secondary,%,5.7
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,15 - 24 years,All levels,%,12.8
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,15 - 24 years,Primary / lower secondary,%,21.4
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,15 - 24 years,Upper secondary / post-secondary,%,10.4
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,25 - 54 years,All levels,%,4.3
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,25 - 54 years,Tertiary,%,3.7
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,25 - 54 years,Upper secondary / post-secondary,%,5.5
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,55 - 74 years,All levels,%,2.9
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,All ages,All levels,%,5.1
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,All ages,Primary / lower secondary,%,12.1
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,All ages,Tertiary,%,4.0
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Female,All ages,Upper secondary / post-secondary,%,6.0
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,15 - 24 years,All levels,%,12.4
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,15 - 24 years,Primary / lower secondary,%,18.8
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,15 - 24 years,Upper secondary / post-secondary,%,10.5
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,25 - 54 years,All levels,%,3.8
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,25 - 54 years,Tertiary,%,3.3
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,25 - 54 years,Upper secondary / post-secondary,%,4.1
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,55 - 74 years,All levels,%,3.5
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,All ages,All levels,%,4.9
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,All ages,Primary / lower secondary,%,8.9
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,All ages,Tertiary,%,3.8
+QLF51,QLF51C01,Unemployment rate,2026Q3,2026,3,2026Q3,Male,All ages,Upper secondary / post-secondary,%,5.4

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.DS_Store
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+.coverage
+htmlcov/
