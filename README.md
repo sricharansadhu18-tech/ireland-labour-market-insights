@@ -123,4 +123,4 @@ Chart tabs: trend line, area, latest bars, box plot, extra views (heatmap / dual
 
 ## Licence / credit
 
-MIT for the code. Data belongs to the **Central Statistics Office, Ireland** — cite CSO if you reuse the numbers.
+MIT for the code. Data belongs to the **Central Statistics Office, Ireland**. Cite CSO if you reuse the numbers.
